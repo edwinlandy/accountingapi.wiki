@@ -2,7 +2,7 @@ This project was born out of a frustration of the importability of with with the
 
 API
 The API exposes a full double entry accounting system.  
-The service is exposed using a REST API, signed with a secret key.  
+The service is exposed using a REST API.
 
 
 /ledgers  
